@@ -1,4 +1,8 @@
 # Ex.No.3-Scenario-Based Report Development Utilizing Diverse Prompting Techniques for the the following Prompt Engineering types with examples - Straightforward Prompts - Tabular Format Prompting - Missing Word Prompting - Preceding Question Prompting.
+
+### Name: HARISH K
+### REGISTER NUMBER : 212225230094
+
 **Prompt:**
 
 "Create a table showing five applications of AI in healthcare, their functions, and their benefits."
